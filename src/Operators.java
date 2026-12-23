@@ -52,7 +52,8 @@ void main() {
     // recalling the earlier explanation about how Java handles division of integers.
     int num1 = 15;
     int num2 = 2;
-
+    double quotient = (double)num1 / num2;
+    System.out.println(quotient);
 
     // Create a variable `avg` of type `double`, and assign to it the average
     // of the values 2, 5, and 4. Then print the value of `avg`.
@@ -60,5 +61,8 @@ void main() {
     // In programming, we refer to such removal of decimal parts as
     // "truncation", and it often results in a loss of information if handled
     // incorrectly.
+    double avg = (double)(2+5+4) / 3;
+    System.out.println(avg);
+    
 
 }
